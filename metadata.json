@@ -1,0 +1,6 @@
+{
+  "name": "Velvet Clue",
+  "description": "An interactive romantic suspense, thriller, and mystery story game for boys and girls featuring dual perspectives, branching chapters, and an interactive hint-checking board.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
